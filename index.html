@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andanças pelo mundo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="w-full" style="background: rgb(102, 113, 90);">
+  <canvas class="page-cursor-trail" aria-hidden="true"></canvas>
+  <main>
+    <section id="hero" data-template-id="hero-section" class="canva-section travel-section" data-height="850" aria-label="Andanças pelo mundo" style="background: rgb(66, 86, 56);">
+      <div class="stage" style="height:850px">
+        <img data-template-id="hero-photo" class="canva-image photo-bg" loading="lazy" src="images/hero.jpg" alt="Mulher correndo com vestido esvoaçante em uma colina">
+        <div class="hero-shade"></div>
+        <canvas class="hero-fog" aria-hidden="true"></canvas>
+        <header class="hero-stack">
+          <h1 data-template-id="hero-title" class="canva-text display" style="font-family: &quot;Bodoni Moda&quot;, serif; font-size: 154px; font-weight: 400; font-style: normal; letter-spacing: 0rem; line-height: 0.85; color: rgb(255, 255, 255);">Andanças pelo mundo</h1>
+          <h2 data-template-id="hero-title-two" class="canva-text display" style="font-family: &quot;Bodoni Moda&quot;, serif; font-size: 153px; font-weight: 400; font-style: normal; letter-spacing: 0rem; line-height: 0.85; color: rgb(255, 255, 255);">E seus encantos.</h2>
+          <p data-template-id="hero-subtitle" class="canva-text soft" style="font-family: Cardo, serif; font-size: 27px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.2; color: rgb(255, 255, 255);">Descobertas, momentos e sensações que ficaram comigo em minhas viagens.</p>
+          <button id="wander" data-template-id="wander-button" class="canva-button wander" style="background: none; color: rgb(255, 255, 255);">
+            <span data-template-id="wander-label" class="canva-text soft" style="font-family: Cardo, serif; font-size: 21px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">Venha comigo</span>
+          </button>
+        </header>
+      </div>
+    </section>
+
+    <section id="lake" data-template-id="lake-section" class="canva-section travel-section" data-height="780" aria-label="Ilumine a água com um rastro de luz" style="background: rgb(130, 118, 142);">
+      <div class="stage" style="height:780px">
+        <img data-template-id="lake-photo" class="canva-image photo-bg" loading="lazy" src="images/lake.jpg" alt="Lago enevoado ao crepúsculo com lua crescente">
+        <div class="lake-tint" aria-hidden="true"></div>
+      </div>
+      <canvas class="lake-light-canvas" aria-label="Desenhe luz através do lago"></canvas>
+      <div class="stage lake-words" style="height:780px">
+        <p data-template-id="lake-trace" class="canva-text soft lake-word" style="left: 28%; top: 14%; font-family: Cardo, serif; font-size: 48px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">Ilumine</p>
+        <p data-template-id="lake-light" class="canva-text soft lake-word" style="left: 55%; top: 27.3%; font-family: Cardo, serif; font-size: 48px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">a água</p>
+        <p data-template-id="lake-across" class="canva-text soft lake-word" style="left: 34.755%; top: 42.7%; font-family: Cardo, serif; font-size: 48px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">com um</p>
+        <p data-template-id="lake-water" class="canva-text soft lake-word" style="left: 48%; top: 62%; font-family: Cardo, serif; font-size: 48px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">rastro de luz</p>
+      </div>
+      <div class="lake-tools" role="toolbar" aria-label="Ferramentas de luz do lago">
+        <button type="button" class="tool-handle" aria-label="Abrir ferramentas de desenho" aria-expanded="false"></button>
+        <div class="tool-options" inert>
+          <button type="button" class="canva-button" style="--order:0" data-brush="thin" aria-pressed="true"><span data-template-id="lake-tool-thin" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; color: rgb(255, 255, 255);">Fino</span></button>
+          <button type="button" class="canva-button" style="--order:1" data-brush="wide" aria-pressed="false"><span data-template-id="lake-tool-wide" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; color: rgb(255, 255, 255);">Largo</span></button>
+          <button type="button" class="canva-button" style="--order:2" data-brush="orb" aria-pressed="false"><span data-template-id="lake-tool-orb" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; color: rgb(255, 255, 255);">Esfera</span></button>
+          <span class="tool-divider" aria-hidden="true"></span>
+          <button type="button" class="canva-button" style="--order:3" data-action="keep" aria-pressed="false"><span data-template-id="lake-tool-keep" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; color: rgb(255, 255, 255);">∞ Manter</span></button>
+          <button type="button" class="canva-button" style="--order:4" data-action="clear"><span data-template-id="lake-tool-clear" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; color: rgb(255, 255, 255);">× Limpar</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section data-template-id="postcards-section" class="canva-section travel-section" data-height="2400" aria-label="Postais de mil recantos" style="background: linear-gradient(rgb(162, 187, 92), rgb(172, 144, 176), rgb(255, 145, 145));">
+      <div class="stage" style="height:2400px;padding-top:0;text-align:center">
+        <h2 data-template-id="postcards-title" class="canva-text display" style="position: absolute; left: 683px; top: 177px; transform: translate(-50%, -50%); white-space: nowrap; margin: 0px; font-family: &quot;Bodoni Moda&quot;, serif; font-size: 120px; font-weight: 400; font-style: normal; letter-spacing: 0rem; line-height: 0.85; color: rgb(255, 255, 255);">Postais de mil recantos</h2>
+        <p data-template-id="postcards-subtitle" class="canva-text soft" style="white-space: nowrap; font-family: Cardo, serif; font-size: 28px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(255, 255, 255);">Momentos especiais, campos floridos e cidades pitorescas</p>
+        <div class="board" style="text-align:left" aria-label="Mural interativo; use as setas do teclado para mover os cartões">
+          <div class="scrap-content">
+            <img data-template-id="scrap-lisbon" class="canva-image scrap-photo" loading="lazy" style="left:26.4%;top:8.6%;width:30.4%;height:18.5%;transform:rotate(-3deg)" src="images/scrap-lisbon.jpg" alt="Longa exposição de trem">
+            <img data-template-id="scrap-flowers" class="canva-image scrap-photo" loading="lazy" style="left:70.5%;top:1.5%;width:30.9%;height:18.2%;transform:rotate(9deg)" src="images/scrap-flowers.jpg" alt="Pássaro voando sobre o rio">
+            <img data-template-id="scrap-tapas" class="canva-image scrap-photo" loading="lazy" style="left:9%;top:46.7%;width:32.4%;height:19%;transform:rotate(6deg)" src="images/scrap-tapas.jpg" alt="Flor rosa desfocada">
+            <img data-template-id="scrap-temple" class="canva-image scrap-photo" loading="lazy" style="left:72.5%;top:41.2%;width:28.5%;height:18.5%;transform:rotate(-6deg)" src="images/scrap-temple.jpg" alt="Saída de emergência e varandas de um prédio">
+            <img data-template-id="scrap-clouds" class="canva-image scrap-photo" loading="lazy" style="left:69.5%;top:68.2%;width:32.3%;height:19.2%;transform:rotate(12deg)" src="images/scrap-clouds.jpg" alt="Cisnes nadando em um lago enevoado ao nascer do sol">
+            <img data-template-id="scrap-city" class="canva-image scrap-photo" loading="lazy" style="left:-0.5%;top:76.3%;width:33.8%;height:19.1%;transform:rotate(-6deg)" src="images/scrap-city.jpg" alt="Lago em forma de coração com brilhos e flores">
+
+            <article data-template-id="note-lisbon" class="canva-card note" style="left: -1.5%; top: 3.9%; transform: rotate(5deg); background: rgb(250, 248, 239);">
+              <p data-template-id="lisbon-date" class="canva-text" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(51, 56, 45); font-size: 19px;">13/04/2027</p>
+              <p data-template-id="lisbon-place" class="canva-text" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(51, 56, 45); font-size: 19px;">Lisboa, 2º dia</p>
+              <p data-template-id="lisbon-entry" class="canva-text entry" contenteditable="plaintext-only" spellcheck="true" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0.02em; line-height: 1.25; color: rgb(51, 56, 45); font-size: 23px;">Perdi o ônibus. Encontrei um café, um doce e as melhores histórias de jardim de um estranho. A luz dourada fez o resto. Melhor acidente da viagem.</p>
+            </article>
+
+            <article data-template-id="note-spain" class="canva-card note" style="left: 51.8%; top: 31.7%; transform: rotate(-8deg); background: rgb(250, 248, 239);">
+              <p data-template-id="spain-date" class="canva-text" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(51, 56, 45); font-size: 19px;">31/12/2027</p>
+              <p data-template-id="spain-place" class="canva-text" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(51, 56, 45); font-size: 19px;">Espanha, 1º dia</p>
+              <p data-template-id="spain-entry" class="canva-text entry" contenteditable="plaintext-only" spellcheck="true" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0.02em; line-height: 1.25; color: rgb(51, 56, 45); font-size: 23px;">Apontei para o que a mesa ao lado estava comendo. Recebi um ensopado misterioso. Foi a melhor coisa que provei nessa viagem!</p>
+            </article>
+
+            <article data-template-id="note-thailand" class="canva-card note" style="left: 33.1%; top: 71.6%; transform: rotate(-1deg); background: rgb(250, 248, 239);">
+              <p data-template-id="thailand-date" class="canva-text" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(51, 56, 45); font-size: 19px;">13/10/2027</p>
+              <p data-template-id="thailand-place" class="canva-text" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(51, 56, 45); font-size: 19px;">Tailândia, 5º dia</p>
+              <p data-template-id="thailand-entry" class="canva-text entry" contenteditable="plaintext-only" spellcheck="true" style="font-family: Cardo, serif; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.25; color: rgb(51, 56, 45); font-size: 23px;">Uma criança me ensinou a dizer "obrigado" em três idiomas. Eu só lembrei de um. Ele foi muito paciente.</p>
+            </article>
+          </div>
+        </div>
+        <div data-template-id="zoom-bar" class="canva-panel zoom-strip" aria-label="Controles de zoom do mural" style="background: rgba(231, 213, 235, 0.44);">
+          <label for="zoom" data-template-id="zoom-label" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">Zoom</label>
+          <input id="zoom" type="range" min="50" max="250" value="100" aria-label="Zoom do mural">
+          <span data-template-id="zoom-value" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255);">100%</span>
+          <button type="button" data-template-id="recentre-button" class="canva-button" style="cursor:pointer;background:transparent;border:0;padding:0;align-self:center">
+            <span data-template-id="recentre-label" class="canva-text" style="font-family: Cardo, serif; font-size: 18px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.3; color: rgb(255, 255, 255); white-space: nowrap;">Centralizar</span>
+          </button>
+        </div>
+        <img data-template-id="bottom-flowers-left" class="canva-image flowers" loading="lazy" src="images/flowers.png" alt="Arbusto de flores lado esquerdo">
+        <img data-template-id="bottom-flowers-right" class="canva-image flowers flowers-right" loading="lazy" src="images/flowers.png" alt="Arbusto de flores lado direito">
+      </div>
+    </section>
+
+    <section id="outro" data-template-id="outro-section" class="canva-section travel-section" data-height="850" aria-label="Vamos nos falar" style="background: rgb(82, 103, 73);">
+      <div class="stage" style="height:850px;text-align:center">
+        <img data-template-id="outro-photo" class="canva-image photo-bg" loading="lazy" style="filter:brightness(.65)" src="images/outro.jpg" alt="Caminho desfocado na floresta">
+        <canvas class="hero-fog" aria-hidden="true"></canvas>
+        <p data-template-id="outro-invitation" class="canva-text soft" style="font-family: Cardo, serif; font-size: 28px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(255, 255, 255);">Histórias, dúvidas, parcerias?</p>
+        <h2 data-template-id="outro-title" class="canva-text display" style="position: absolute; left: 683px; top: 384px; transform: translate(-50%, -50%); white-space: nowrap; margin: 0px; font-family: &quot;Bodoni Moda&quot;, serif; font-size: 187px; font-weight: 400; font-style: normal; letter-spacing: 0rem; line-height: 0.85; color: rgb(255, 255, 255);">Vamos nos falar</h2>
+        <footer class="outro-contact">
+          <p data-template-id="contact-phone" class="canva-text soft" style="font-family: Cardo, serif; font-size: 24px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(255, 255, 255);">(123) 456-7890</p>
+          <p data-template-id="contact-email" class="canva-text soft" style="font-family: Cardo, serif; font-size: 24px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(255, 255, 255);">contato@meusite.com.br</p>
+          <p data-template-id="contact-social" class="canva-text soft" style="font-family: Cardo, serif; font-size: 24px; font-weight: 400; font-style: normal; letter-spacing: 0px; line-height: 1.4; color: rgb(255, 255, 255);">@meusite</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
